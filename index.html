@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📚 Attendance Management System</h1>
+    <p>Manage students' attendance easily.</p>
+
+    <div class="form">
+
+        <input
+            type="text"
+            id="studentName"
+            placeholder="Enter Student Name">
+
+        <select id="attendanceStatus">
+            <option value="Present">✅ Present</option>
+            <option value="Absent">❌ Absent</option>
+        </select>
+
+        <button onclick="addAttendance()">
+            Add Attendance
+        </button>
+
+    </div>
+
+    <input
+        type="text"
+        id="search"
+        placeholder="Search Student..."
+        onkeyup="searchStudent()">
+
+    <table>
+
+        <thead>
+
+            <tr>
+                <th>Student</th>
+                <th>Status</th>
+            </tr>
+
+        </thead>
+
+        <tbody id="attendanceTable">
+
+        </tbody>
+
+    </table>
+
+    <div class="summary">
+
+        <h3>Total Present:
+            <span id="presentCount">0</span>
+        </h3>
+
+        <h3>Total Absent:
+            <span id="absentCount">0</span>
+        </h3>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+    <script src="./script.js"></script>
+  </body>
+</html>
